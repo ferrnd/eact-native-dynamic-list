@@ -1,42 +1,43 @@
-# MyList - Lista de Tarefas
+# MyList - Task List
 
-Um aplicativo simples de lista de tarefas desenvolvido com React Native e Expo. Permite adicionar e remover tarefas de forma intuitiva.
+A simple task list app developed with React Native and Expo. Allows adding and removing tasks
+intuitively.
 
-## Funcionalidades
+## Features
 
-- Adicionar novas tarefas
-- Remover tarefas existentes
-- Interface limpa e responsiva
+- Add new tasks
+- Remove existing tasks
+- Clean and responsive interface
 
-## Tecnologias Utilizadas
+## Technologies Used
 
 - React Native
 - Expo
 - JavaScript
 
-## Instalação
+## Installation
 
-1. Certifique-se de ter o Node.js instalado.
-2. Instale o Expo CLI globalmente: `npm install -g @expo/cli`
-3. Clone ou baixe o projeto.
-4. Navegue até o diretório do projeto: `cd mylist`
-5. Instale as dependências: `npm install`
+1. Make sure you have Node.js installed.
+2. Install Expo CLI globally: `npm install -g @expo/cli`
+3. Clone or download the project.
+4. Navigate to the project directory: `cd mylist`
+5. Install dependencies: `npm install`
 
-## Como Executar
+## How to Run
 
-1. Inicie o servidor Expo: `npm start`
-2. Use o aplicativo Expo Go no seu dispositivo móvel para escanear o QR code, ou execute em um emulador/simulador.
+1. Start the Expo server: `npm start`
+2. Use the Expo Go app on your mobile device to scan the QR code, or run on an emulator/simulator.
 
-## Estrutura do Projeto
+## Project Structure
 
-- `App.js`: Componente principal do aplicativo
-- `package.json`: Dependências e scripts
-- `assets/`: Recursos estáticos (imagens, etc.)
+- `App.js`: Main app component
+- `package.json`: Dependencies and scripts
+- `assets/`: Static resources (images, etc.)
 
-## Contribuição
+## Contribution
 
-Sinta-se à vontade para contribuir com melhorias ou correções de bugs. Abra uma issue ou envie um pull request.
+Feel free to contribute with improvements or bug fixes. Open an issue or send a pull request.
 
-## Licença
+## License
 
-Este projeto é de código aberto e está sob a licença MIT.
+This project is open source and under the MIT license.
